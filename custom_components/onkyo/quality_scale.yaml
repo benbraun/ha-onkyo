@@ -1,0 +1,4 @@
+# Translation checks exercised by tests/translations_check.py.
+rules:
+  config-flow: done
+  exception-translations: done

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Network audio receiver</title>
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="#102638"/>
+  <path d="M40 64h176a12 12 0 0 1 12 12v99a12 12 0 0 1-12 12H40a12 12 0 0 1-12-12V76a12 12 0 0 1 12-12" fill="#e4f1f3"/>
+  <path stroke="#9cb8c4" stroke-width="10" d="M49 195h30m98 0h30"/>
+  <rect x="42" y="83" width="91" height="61" rx="7" fill="#102638"/>
+  <path stroke="#53ddd0" stroke-linecap="round" stroke-width="8" d="M57 110v8m15-16v24m15-32v40m15-29v18m15-13v8"/>
+  <circle cx="181" cy="124" r="36" fill="#102638"/>
+  <circle cx="181" cy="124" r="27" fill="#28475e"/>
+  <path d="m181 104 0-10" stroke-width="7" stroke-linecap="round" stroke="#53ddd0" transform="rotate(38 181 124)"/>
+  <circle cx="51" cy="162" r="6" fill="#10746f"/>
+  <path d="M74 162h50" stroke="#6c8795" stroke-width="7" stroke-linecap="round"/>
+</svg>

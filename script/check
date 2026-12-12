@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lint, translations and tests. Run from the repository root after
+#   uv venv -p 3.14 .venv && uv pip install -p .venv -r requirements-dev.txt
+set -eu
+.venv/bin/python script/check_package.py
+.venv/bin/ruff check custom_components tests script
+.venv/bin/ruff format --check custom_components tests script
+.venv/bin/python script/translations.py --check
+.venv/bin/python -m pytest -q --timeout 60 "$@"

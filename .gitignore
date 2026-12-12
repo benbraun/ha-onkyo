@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.coverage
+dist/
+.DS_Store
+
+# Local build and test outputs
+*.egg-info/
+.mypy_cache/
+.env
+.env.*

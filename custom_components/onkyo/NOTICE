@@ -1,0 +1,15 @@
+Onkyo Network Player
+https://github.com/benbraun/ha-onkyo
+
+Derived from the Home Assistant Onkyo integration and tests.
+Copyright The Home Assistant Authors. Apache License 2.0.
+https://github.com/home-assistant/core/tree/47ffe7523cc35a27d9c63d7bf89319b75e8f9f00/homeassistant/components/onkyo
+See LICENSE-APACHE-2.0. Changes by Benjamin Braun include network playback,
+artwork, receiver settings, browsing, connection recovery and packaging.
+
+This distribution includes aioonkyo by Artur Pragacz and contributors.
+https://github.com/benbraun/aioonkyo/tree/90a8cd487bef29ec623187493b3de8cc2498be6e
+The bundled source is unchanged from that fork, which adds NET/USB support
+to arturpragacz/aioonkyo. See _vendor/aioonkyo/LICENCE for GPL version 3.
+The combined distribution is provided under GPL version 3. The original
+Apache-licensed portions retain their license and notices.
