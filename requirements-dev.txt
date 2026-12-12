@@ -1,4 +1,4 @@
 homeassistant==2026.12.2
 pytest-homeassistant==2026.12.2
-ruff==0.16.10
+ruff==0.17.6
 pytest-timeout==2.4.0
